@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>ATM Management System</h1>
+    
+    <div id="tabs">
+        <button onclick="showTab('addAccount')">Add Account</button>
+        <button onclick="showTab('showAccounts')">Show All Accounts</button>
+        <button onclick="showTab('transaction')">Withdraw/Deposit</button>
+    </div>
+
+    <div id="addAccount" class="tab">
+        <h2>Add Account</h2>
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="text" id="accountNumber" placeholder="Account Number" required>
+        <input type="text" id="accountType" placeholder="Account Type" required>
+        <input type="number" id="balance" placeholder="Initial Balance" required>
+        <button onclick="addAccount()">Add Account</button>
+    </div>
+
+    <div id="showAccounts" class="tab" style="display:none;">
+        <h2>All Accounts</h2>
+        <ul id="accountList"></ul>
+    </div>
+
+    <div id="transaction" class="tab" style="display:none;">
+        <h2>Withdraw/Deposit</h2>
+        <input type="text" id="transAccountNumber" placeholder="Account Number">
+        <input type="number" id="amount" placeholder="Amount">
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="withdraw()">Withdraw</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

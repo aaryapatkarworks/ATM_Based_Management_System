@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>ATM Management System</title>
+</head>
+<body>
+    <div class="container">
+        <h1>ATM Management System</h1>
+        <form id="accountForm">
+            <input type="text" id="name" placeholder="Enter Name" required>
+            <input type="text" id="acc_number" placeholder="Enter Account Number" required>
+            <input type="text" id="acc_type" placeholder="Enter Account Type" required>
+            <input type="number" id="balance" placeholder="Enter Balance" required>
+            <button type="submit">Add Account</button>
+        </form>
+
+        <div id="accountsList"></div>
+
+        <button id="showAccounts">Show All Accounts</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
